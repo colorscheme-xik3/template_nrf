@@ -1,0 +1,9 @@
+mainmenu "template"
+
+# Load the standard Zephyr options
+source "Kconfig.zephyr"
+
+# Create a menu for your own future settings
+menu "Application Settings"
+    # You can add options here later!
+endmenu

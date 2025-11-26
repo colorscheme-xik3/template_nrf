@@ -1,1 +1,14 @@
-build*/
+# Ignore build artifacts
+build/
+build_*/
+*.hex
+*.bin
+*.elf
+*.map
+
+# Ignore VS Code local user settings
+.vscode/
+
+# Ignore Python/System junk
+__pycache__/
+.DS_Store

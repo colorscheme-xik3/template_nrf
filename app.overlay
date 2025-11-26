@@ -1,0 +1,23 @@
+/ {
+    /* 
+     * TIP:
+     * The nRF54L15 DK board file already defines "led0", "led1", "button0", etc.
+     * In this overlay, we simply give them "Semantic Names" (names that describe function).
+     * 
+     * This way, if you change hardware later, you only change the mapping here,
+     * not in your C code.
+     */
+    aliases {
+        // Map "led_status" to the physical LED 0 on the board
+        led-status = &led0;
+        
+        // Map "btn_sleep" to the physical Button 0 on the board
+        btn-sleep = &button0;
+    };
+};
+
+/* 
+ * If you ever need to change the default configuration of the LED
+ * (e.g., make it compatible with PWM later), you can override it here.
+ * For now, we leave it as default GPIO.
+ */
